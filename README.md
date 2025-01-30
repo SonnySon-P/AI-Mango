@@ -6,7 +6,9 @@
 
 **競賽網址：** [競賽網站](https://aidea-web.tw/aicup_mango)
 
-**開發環境：** Python、Keras
+**開發語言與套件：** Python、Keras
+
+**開發環境：** Google Colaboratory
 
 **參考程式資源：** 競賽程式主要參考資源有二，根據相關資料來完成該程式，其分別如下：
 1. AI CUP官方提供的程式範例。
