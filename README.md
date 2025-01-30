@@ -1,4 +1,4 @@
-# AIMango
+# AI Mango Competition
 
 **作品名稱：** 辨識愛文芒果的等級
 	
