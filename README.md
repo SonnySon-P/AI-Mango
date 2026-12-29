@@ -12,6 +12,8 @@
 
 **開發環境：** Google Colaboratory
 
+**訓練圖片：** 本專案之訓練影像主要採用參賽期間，由競賽主辦單位所提供之資料集。
+
 **參考程式資源：** 競賽程式主要參考資源有二，根據相關資料來完成該程式，其分別如下：
 1. AI CUP官方提供的程式範例。
 2. [『機器學習 ML NOTE』 CNN演化史(AlexNet、VGG、Inception、ResNet)+Keras Coding](https://medium.com/雞雞與兔兔的工程世界/機器學習-ml-note-cnn演化史-alexnet-vgg-inception-resnet-keras-coding-668f74879306)
