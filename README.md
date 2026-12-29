@@ -6,7 +6,9 @@
 
 **競賽網址：** [競賽網站](https://aidea-web.tw/aicup_mango)
 
-**開發語言與套件：** Python、Keras
+**開發語言與套件：** Python
+
+**開發套件：** TensorFlow（3.15.1）、Keras（2.22.0）、matplotlib、numpy、pandas、seaborn、sklearn
 
 **開發環境：** Google Colaboratory
 
